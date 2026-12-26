@@ -112,5 +112,5 @@ Les clés Supabase sont configurées dans `index.html` (variables directement da
 ## ⏱️ Disponibilité du système
 
 <!-- UPTIME_BADGE_START -->
-🟢 **Système actif depuis : 313 jours** *(dernière vérification : 2026-12-21)*
+🟢 **Système actif depuis : 318 jours** *(dernière vérification : 2026-12-26)*
 <!-- UPTIME_BADGE_END -->
